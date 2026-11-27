@@ -1,16 +1,15 @@
 # Measuring Missed Errors and Harmful Changes in LLM Self-Verification
 
-This repository contains anonymized code, results, and reproduction materials supporting the study:
+Core source files for the self-verification evaluation on MATH500.
 
-**When LLMs Check Their Own Work, Does It Help? Measuring Missed Errors and Harmful Changes in Self-Verification**
+Key scripts:
+- answer_check.py — answer normalization and matching
+- config.py — model roster and settings
+- metrics.py — FRR / HCR calculation
+- bootstrap_ci.py — confidence intervals
+- summarize.py — result summaries
+- run_experiment.py / run_all.py — main pipeline
 
-## Contents
-- Scripts for detecting self-checks in model outputs
-- Judge prompts and grading logic for before/after claims
-- Analysis code for False Reassurance Rate (FRR) and Harmful Change Rate (HCR)
-- Anonymized result summaries from runs on MATH500
+Full results CSVs and complete code are in the private development fork; these files provide the essential source for reproduction.
 
-## Reproduction
-Full experimental details appear in the accompanying paper. This repository holds the supporting code and materials for reproducibility.
-
-No author-identifying information is present.
+No author-identifying information.
